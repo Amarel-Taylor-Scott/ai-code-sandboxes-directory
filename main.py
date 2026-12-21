@@ -1,4 +1,4 @@
-"""AI Code Sandboxes Directory — CLI.
+"""AI Code Sandboxes Directory: CLI.
 
 Search, filter, and export a curated registry of code-sandbox tools, and
 regenerate the README from it.

@@ -1,12 +1,12 @@
-"""AI Code Sandboxes Directory — curated registry.
+"""AI Code Sandboxes Directory: curated registry.
 
 A catalog of tools for running untrusted/AI-generated code safely: agent code-
 interpreter sandboxes, microVM/isolation runtimes, cloud development
 environments, and serverless/on-demand compute. Entries are public
-projects/products catalogued with links — no third-party code is vendored here.
+projects/products catalogued with links: no third-party code is vendored here.
 
 Each entry records: name, vendor, category, whether it is open-source, license,
-a short note, and a link. Specs reflect public info at time of writing — verify
+a short note, and a link. Specs reflect public info at time of writing: verify
 against the source. Curation is best-effort and community-correctable via PRs;
 if a license is uncertain, the entry is omitted.
 """
@@ -47,7 +47,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public code-sandbox tools (links only; no code vendored).
+# Registry: curated, public code-sandbox tools (links only; no code vendored).
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
     # --- Code interpreter / agent sandboxes ---
