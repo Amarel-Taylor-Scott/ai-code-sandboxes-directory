@@ -1,0 +1,24 @@
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:cloud-hypervisor/cloud-hypervisor", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:coder/code-server", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:coder/coder", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:containers/bubblewrap", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:e2b-dev/e2b", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:engineer-man/piston", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:firecracker-microvm/firecracker", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:gitpod-io/gitpod", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:google/gvisor", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:google/nsjail", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:judge0/judge0", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:jupyter-server/kernel_gateway", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:kata-containers/kata-containers", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:loft-sh/devpod", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "to": "github:pyodide/pyodide", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-code-sandboxes-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
